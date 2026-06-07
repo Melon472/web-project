@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <script src="lr4.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS ЛР3</title>
+</head>
+
+<body>
+
+    <form>
+
+        <label>Дата народження:</label>
+        <input type="date" id="birth"><br><br>
+
+        <label>Результат:</label>
+        <input type="text" id="result" readonly><br><br>
+
+        <button type="button" onclick="calcWeeks()">Ок</button>
+        <button type="reset">Відмінити</button>
+    </form>
+
+    <br><br>
+
+    <a href="https://www.wikipedia.org/" onclick="showTime()">Час з початку доби</a>
+
+    <h3>Зміна теми</h3>
+    <label>Колір фону:</label>
+    <input type="color" id="bgcolor">
+
+    <label>Колір тексту:</label>
+    <input type="color" id="txtcolor">
+
+    <button onclick="changeColors()">Змінити Колір</button>
+
+    <h3>Зміна кольору елементів</h3>
+
+    <label>Оберіть елемент:</label>
+    <select id="elementType">
+        <option value="p">Текст (p)</option>
+        <option value="input">Input</option>
+        <option value="button">Кнопки</option>
+        <option value="label">Label</option>
+        <option value="h1">Заголовки</option>
+    </select>
+
+    <br><br>
+
+    <label>Колір:</label>
+    <input type="color" id="colorPicker">
+
+    <br><br>
+
+    <button onclick="changeElementColor()">Змінити</button>
+
+    <hr>
+
+    <h2 style="text-align:center; color: oldlace;">DOM взаємодія</h2>
+
+    <div style="text-align:center; margin: 20px;">
+        <input type="text" id="userText" placeholder="Введи текст">
+        <button onclick="addItem()">Додати</button>
+    </div>
+
+    <ul id="dynamicList" style="color: oldlace; text-align:center;"></ul>
+
+    <div style="text-align:center; margin-top:20px;">
+        <button onclick="clearList()">Очистити список</button>
+    </div>
+
+</body>
+
+</html>

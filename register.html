@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Реєстрація</title>
+    <link rel="icon" type="image/png" href="image/favicon.png">
+    <!-- Bootstrap icons -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="body">
+
+<header class="header">
+        <h3 class="head_name">IT-шна КОМОРА</h3>
+        <nav class="nav">
+        <a href="index.html">Головна</a>
+        <a href="comps%24notebooks.html">Комп'ютери та ноутбуки</a>
+        <a href="comp_parts.html">Комп'ютерні комплектуючі</a>
+        <a href="about_us.html">Про нас</a>
+        </nav>
+</header>
+
+<main>
+
+    <hr>
+
+    <form id="registration">
+
+    <div class="form-container">
+        <h2>Реєстрація</h2>
+
+        <div class="form-group">
+            <label for="fio">ПІБ:</label>
+            <input id="fio" name="fio" type="text"
+                placeholder="Іваненко Іван Іванович"
+                pattern="^[А-ЯІЇЄҐ][а-яіїєґ']+\s[А-ЯІЇЄҐ][а-яіїєґ']+\s[А-ЯІЇЄҐ][а-яіїєґ']+$"
+                title="Введіть ПІБ у форматі: Прізвище Ім'я По батькові"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Електронна пошта:</label>
+            <input type="email"
+                name="email"
+                placeholder="example@gmail.com"
+                pattern="^[^\s@]+@[^\s@]+\.[^\s@]{2,}$"
+                title="Введіть коректний email (наприклад: name@gmail.com)"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Номер телефону:</label>
+            <input id="phone" name="phone" type="tel"
+                   placeholder="+380XXXXXXXXX"
+                   pattern="\+380[0-9]{9}" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Пароль:</label>
+            <input id="password" name="password" type="password"
+                minlength="6"
+                pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d_]{6,}$"
+                title="Мінімум 6 символів, хоча б 1 літера і 1 цифра"
+                required>
+        </div>
+
+        <fieldset class="delivery">
+
+            <legend>Параметри доставки</legend>
+
+            <div class="form-group">
+                <label for="address">Адреса:</label>
+                <input type="text"
+                       name="address"
+                       placeholder="вул. Зяблова 12"
+                       pattern="^(вул\.\s?[А-ЯІЇЄҐ][а-яіїєґ']+\s\d+[А-ЯІЇЄҐа-яіїєґ]?|[А-ЯІЇЄҐ][а-яіїєґ']+\sвул\.\s\d+[А-ЯІЇЄҐа-яіїєґ]?)$"
+                       title="Формат: вул. Назва 12 або Назва вул. 12"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="postcode">Поштовий індекс:</label>
+                <input id="postcode" name="postcode" type="text" pattern="[0-9]{5}" placeholder="12345" title="Введіть 5 цифр">
+            </div>
+
+        </fieldset>
+
+        <div class="form-group">
+
+            <button type="submit">Зареєструватись</button>
+
+        </div>
+
+    </div>
+
+</form>
+
+</main>
+
+<footer class="footer">
+    <hr>
+        автор: Кхадар Андрій<br>
+        &copy; 2026 - Всі права захищені<br>
+        <a href="andrettery@gmail.com">andrettery@gmail.com</a>
+</footer>
+
+</body>
+</html>
